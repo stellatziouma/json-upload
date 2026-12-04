@@ -92,7 +92,7 @@
     "useAutoCloseBatch": true,
     "useAutoCloseBatchTimer": "22:05",
     "useAutoParams": true,
-    "useAutoParamsTimer": "12:00",
+    "useAutoParamsTimer": "12:25",
     "alphaBankDCCSupport": true,
     "alphaBankDCCProfileId": "19011",
     "alphaBankDCCPartnerId": "9011",
